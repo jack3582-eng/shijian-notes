@@ -27,7 +27,14 @@
 
 手机与电脑使用同一套设计，但各自独立安装、离线运行：
 
-**在线地址 / 安装入口：https://jack3582-eng.github.io/shijian-notes/**（源码在 [`mobile/`](mobile/README.md)，由 GitHub Actions 自动发布）
+| 平台 | 获取方式 |
+| --- | --- |
+| **Android** | 从 [Releases](https://github.com/jack3582-eng/shijian-notes/releases) 下载 **`shijian-notes-android.apk`**（约 4.4 MB），传到手机后直接安装；首次安装需在系统提示中允许「安装未知来源应用」 |
+| **Android / iOS / 平板** | 浏览器打开在线地址 → Android 点 `⋮`「安装应用」，iPhone/iPad 用 Safari「分享 → 添加到主屏幕」，全屏离线使用 |
+
+**在线地址 / 安装入口：https://jack3582-eng.github.io/shijian-notes/**（源码在 [`mobile/`](mobile/README.md)，由 GitHub Actions 自动发布；首次使用需在仓库 Settings → Pages → Build and deployment 中选择 Source 为 **GitHub Actions** 开启一次）
+
+> APK 由 GitHub Actions 使用 Capacitor 自动构建（见 `.github/workflows/android-apk.yml`），为调试签名版本；iOS 因 App Store 签名限制，采用官方推荐的 PWA「添加到主屏幕」方式，功能与 APK 完全一致。
 
 | Android 浅色 | Android 深色 | 手机端裁剪 |
 | --- | --- | --- |

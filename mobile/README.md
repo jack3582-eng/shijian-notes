@@ -2,11 +2,16 @@
 
 手机端采用 **PWA（渐进式 Web 应用）** 形式，与桌面版同源设计：安装后拥有独立图标、全屏界面、离线可用，功能覆盖多标签、连续书写、图片与裁剪、页面缩放、自由字号、浅色/深色主题。
 
-## 在线地址
+## 获取方式
 
-部署在本仓库的 GitHub Pages：
+| 平台 | 方式 |
+| --- | --- |
+| Android | 从仓库 [Releases](https://github.com/jack3582-eng/shijian-notes/releases) 下载 `shijian-notes-android.apk`（约 4.4 MB）直接安装；或用浏览器打开在线地址安装 PWA |
+| iPhone / iPad | Safari 打开在线地址 → 分享 → 添加到主屏幕（iOS 无法直接安装未签名 IPA，PWA 是官方推荐的分发方式，功能一致） |
 
-**https://jack3582-eng.github.io/shijian-notes/**
+**在线地址（GitHub Pages）**：https://jack3582-eng.github.io/shijian-notes/
+
+> 首次使用需在 GitHub 仓库 **Settings → Pages → Build and deployment** 中把 Source 设为 **GitHub Actions** 开启一次；之后每次推送都会由 `.github/workflows/pages.yml` 自动更新。
 
 也可以在本地运行：`python -m http.server 8080`（PWA 需要 http://localhost 或 https 地址，不能直接双击 `index.html` 安装）。
 

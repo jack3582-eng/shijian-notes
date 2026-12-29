@@ -9,6 +9,7 @@
 - 手机端对齐桌面版能力：多标签切换、长按重命名、连续不分页编辑、相册/拍照/粘贴插入图片、图片自定义尺寸与裁剪、页面缩放、自由字号、浅色/深色主题、查找替换、导入导出、打印。
 - 手机端使用 IndexedDB 存储笔记与图片，附本地备份与损坏恢复。
 - 新增 `.github/workflows/pages.yml` 自动发布与 `npm run mobile` 手机端自动化测试（Android / iOS 视口）。
+- 新增 `.github/workflows/android-apk.yml`：用 Capacitor 自动构建 `shijian-notes-android.apk`（约 4.4 MB）并附带到 v1.1.0 Release。
 
 ## [1.1.0] - 2026-12-29
 
