@@ -2,6 +2,14 @@
 
 本项目的所有重要变更都会记录在此文件。版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [未发布] — 移动端 PWA
+
+### 新增
+- 新增 `mobile/` 手机端 PWA（Android / iOS / 平板共用一套零依赖代码），GitHub Pages 在线地址 `https://jack3582-eng.github.io/shijian-notes/`，支持安装到主屏幕与 Service Worker 离线运行。
+- 手机端对齐桌面版能力：多标签切换、长按重命名、连续不分页编辑、相册/拍照/粘贴插入图片、图片自定义尺寸与裁剪、页面缩放、自由字号、浅色/深色主题、查找替换、导入导出、打印。
+- 手机端使用 IndexedDB 存储笔记与图片，附本地备份与损坏恢复。
+- 新增 `.github/workflows/pages.yml` 自动发布与 `npm run mobile` 手机端自动化测试（Android / iOS 视口）。
+
 ## [1.1.0] - 2026-12-29
 
 ### 新增

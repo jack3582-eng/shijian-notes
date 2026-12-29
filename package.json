@@ -13,6 +13,7 @@
     "edge": "node tests/edge.js",
     "settings": "node tests/settings.js",
     "smoke": "node tests/smoke-packaged.js",
+    "mobile": "node tests/mobile.js",
     "package": "node scripts/package.mjs"
   },
   "devDependencies": {

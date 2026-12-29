@@ -5,7 +5,7 @@
 ![License](https://img.shields.io/badge/License-MIT-2F6B57)
 ![Version](https://img.shields.io/badge/version-v1.1.0-2F6B57)
 
-一本可以放截图的轻量桌面笔记：顶部标签切换多篇笔记，正文**连续滚动、不分页**，截图直接粘进去，支持浅色 / 深色主题、页面缩放、自由字号、图片自定义尺寸与裁剪。完全离线，数据只保存在本机。
+一本可以放截图的轻量笔记，覆盖 **Windows 电脑 + Android / iOS 手机**：顶部标签切换多篇笔记，正文**连续滚动、不分页**，截图直接粘进去，支持浅色 / 深色主题、页面缩放、自由字号、图片自定义尺寸与裁剪。完全离线，数据只保存在本机。
 
 > 英文版说明见 [README.en.md](README.en.md) · 更新日志见 [CHANGELOG.md](CHANGELOG.md) · 贡献指南见 [CONTRIBUTING.md](CONTRIBUTING.md)
 
@@ -22,6 +22,21 @@
 | 自由设置字号 | 图片自定义尺寸 | 图片裁剪 |
 | --- | --- | --- |
 | ![字号设置](docs/screenshots/font-size.png) | ![自定义尺寸](docs/screenshots/image-size.png) | ![图片裁剪](docs/screenshots/image-crop.png) |
+
+## 手机端（Android / iOS / 平板）
+
+手机与电脑使用同一套设计，但各自独立安装、离线运行：
+
+**在线地址 / 安装入口：https://jack3582-eng.github.io/shijian-notes/**（源码在 [`mobile/`](mobile/README.md)，由 GitHub Actions 自动发布）
+
+| Android 浅色 | Android 深色 | 手机端裁剪 |
+| --- | --- | --- |
+| ![Android 浅色](docs/screenshots/mobile-light.png) | ![Android 深色](docs/screenshots/mobile-dark.png) | ![手机端裁剪](docs/screenshots/mobile-crop.png) |
+
+- **Android（Chrome / Edge）**：打开上面的网址 → 右上角 `⋮` → **「安装应用」/「添加到主屏幕」**，桌面即生成图标，全屏、离线可用。
+- **iPhone / iPad（Safari）**：用 Safari 打开网址 → **分享** → **「添加到主屏幕」** → 添加。
+- 手机端功能与桌面版一致：多标签、连续不分页、相册选图 / 拍照 / 长按粘贴截图、图片自定义尺寸与裁剪、页面缩放、自由字号、浅色 / 深色、查找替换、导入导出，笔记与图片保存在本设备的 IndexedDB 中。
+- 手机端与电脑端数据相互独立，可用「导出为 HTML」（内嵌图片）在设备间搬运。
 
 ---
 
@@ -118,6 +133,7 @@ npm run edge                            # 边界场景测试（快捷键、缩�
 npm run settings                        # 页面缩放、自由字号、图片自定义尺寸与裁剪专项测试（含重启持久化）
 npm run package                         # 打包为 dist\拾笺笔记-win32-x64\ 并生成 zip
 npm run smoke                           # 对打包后的 exe 做启动、拖图、落盘、重启恢复冒烟测试
+npm run mobile                          # 手机端 PWA 自动化测试（Android / iOS 视口、离线、裁剪等）
 python tests/os-shot.py                 # 抓取真实窗口（含系统标题栏按钮）的浅色与深色截图
 ```
 
@@ -131,6 +147,14 @@ src/
   styles.css     浅色 / 深色主题变量与全部样式
   renderer.js    编辑器、标签页、图片、查找替换、菜单与保存逻辑
   assets/        应用图标（png / ico）
+mobile/            手机端 PWA（Android / iOS 共用，零依赖）
+  index.html     界面结构 + SVG 图标
+  styles.css     响应式浅色 / 深色主题与底部面板样式
+  app.js         IndexedDB 存储、编辑器、图片裁剪、缩放字号等逻辑
+  manifest.webmanifest / sw.js  PWA 安装清单与离线缓存
+  icons/         192 / 512 / maskable 图标
+  README.md      手机安装与数据说明
+.github/workflows/pages.yml  自动发布手机端到 GitHub Pages
 scripts/
   make_icon.py   生成应用图标
   package.mjs    调用 @electron/packager 打包并校验 asar 内容
@@ -141,6 +165,7 @@ tests/
   settings.js    页面缩放 / 字号 / 自定义尺寸 / 裁剪专项测试
   smoke-packaged.js  打包产物冒烟测试
   os-shot.py     真实窗口截图（可传 `light:1.25`、`dark:1.5` 指定缩放档位）
+  mobile.js      手机端 PWA 自动化测试（Android / iOS 视口）
 ```
 
 数据安全设计：写入采用「临时文件 + 原子替换」，只有合法 JSON 才会覆盖 `.bak`；所有粘贴 / 拖入内容经白名单净化；渲染进程开启 `contextIsolation` + `sandbox`，关闭 `nodeIntegration`，禁止新窗口和任意跳转，禁用开发者工具快捷键。

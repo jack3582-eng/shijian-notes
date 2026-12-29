@@ -5,7 +5,7 @@
 ![License](https://img.shields.io/badge/License-MIT-2F6B57)
 ![Version](https://img.shields.io/badge/version-v1.1.0-2F6B57)
 
-A lightweight, offline-first desktop notebook for Windows with screenshot support. Switch between notes in a top tab bar, write continuously with **no pagination**, paste screenshots directly, and choose light or dark themes.
+A lightweight, offline-first notebook for **Windows PC + Android / iOS phones** with screenshot support. Switch between notes in a top tab bar, write continuously with **no pagination**, paste screenshots directly, and choose light or dark themes.
 
 中文文档：[README.md](README.md)
 
@@ -21,11 +21,25 @@ A lightweight, offline-first desktop notebook for Windows with screenshot suppor
 - **Safe local storage** — atomic JSON writes, `.bak` backup with automatic recovery, images stored as separate files under `data/images/` and referenced via a custom `noteimg://` protocol, flush-on-close.
 - **Zero runtime dependencies** — plain HTML / CSS / JavaScript inside Electron, no frontend framework, fully offline.
 
+## Mobile (Android / iOS / tablets)
+
+The mobile edition is a zero-dependency PWA with the same design and feature set, installable on your home screen and fully offline:
+
+**Live URL: https://jack3582-eng.github.io/shijian-notes/** (source in [`mobile/`](mobile/README.md), auto-deployed via GitHub Actions)
+
+- **Android (Chrome / Edge)**: open the URL → `⋮` → **Install app / Add to Home screen**.
+- **iPhone / iPad (Safari)**: open the URL → **Share** → **Add to Home Screen**.
+- Notes and images are stored locally in IndexedDB on each device; use HTML export (with embedded images) to move content between devices.
+
 ## Preview
 
 | Light | Dark |
 | --- | --- |
 | ![Light theme](docs/screenshots/overview-light.png) | ![Dark theme](docs/screenshots/overview-dark.png) |
+
+| Android light | Android dark | Mobile crop |
+| --- | --- | --- |
+| ![Android light](docs/screenshots/mobile-light.png) | ![Android dark](docs/screenshots/mobile-dark.png) | ![Mobile crop](docs/screenshots/mobile-crop.png) |
 
 ## Download & Run
 
@@ -54,6 +68,7 @@ npm run edge        # edge cases
 npm run settings    # zoom / font / image size & crop tests
 npm run package     # build portable app + zip into dist/
 npm run smoke       # smoke test the packaged executable
+npm run mobile      # mobile PWA tests (Android / iOS viewports, offline, crop)
 ```
 
 ## License
