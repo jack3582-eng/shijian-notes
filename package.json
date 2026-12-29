@@ -1,0 +1,23 @@
+{
+  "name": "shijian-notes",
+  "productName": "拾笺笔记",
+  "version": "1.1.0",
+  "description": "一本可以放截图的轻量笔记：顶部标签切换，连续不分页，浅色/深色主题。",
+  "main": "src/main.js",
+  "author": "拾笺笔记",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node tests/e2e.js",
+    "edge": "node tests/edge.js",
+    "settings": "node tests/settings.js",
+    "smoke": "node tests/smoke-packaged.js",
+    "package": "node scripts/package.mjs"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.2",
+    "playwright-core": "^1.58.2"
+  }
+}
