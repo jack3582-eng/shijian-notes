@@ -27,7 +27,7 @@
 
 ## 一、获取与运行（Windows 10 / 11，64 位）
 
-1. 从 [Releases](https://github.com/jack3582-eng/shijian-notes/releases) 下载 `拾笺笔记-win32-x64.zip`（或下载本仓库源码后按第六节自行打包）。
+1. 从 [Releases](https://github.com/jack3582-eng/shijian-notes/releases) 下载 `shijian-notes-win32-x64-v1.1.0.zip`（约 151 MB，或下载本仓库源码后按第六节自行打包）。
 2. 解压后双击 `拾笺笔记-win32-x64\拾笺笔记.exe` 即可使用，无需安装。
 3. 程序未做商业代码签名，第一次启动如果 Windows 弹出「已保护你的电脑」，点 **更多信息 → 仍要运行** 即可。
 4. 绿色便携：整个文件夹可以放在任意位置，但请**整个文件夹一起移动**（exe 需要同目录下的 `resources` 等文件），**不要只单独复制 exe**。

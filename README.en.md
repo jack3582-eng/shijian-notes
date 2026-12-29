@@ -29,7 +29,7 @@ A lightweight, offline-first desktop notebook for Windows with screenshot suppor
 
 ## Download & Run
 
-Requires Windows 10/11 x64. Download `拾笺笔记-win32-x64.zip` from [Releases](https://github.com/jack3582-eng/shijian-notes/releases), extract it, and run `拾笺笔记.exe`.
+Requires Windows 10/11 x64. Download `shijian-notes-win32-x64-v1.1.0.zip` (~151 MB) from [Releases](https://github.com/jack3582-eng/shijian-notes/releases), extract it, and run `拾笺笔记.exe` inside the `拾笺笔记-win32-x64` folder.
 
 > Keep the entire folder together — the executable needs its sibling `resources/`, DLLs and `.pak` files. Create a Desktop shortcut instead of moving the `.exe` out of the folder. Unsigned builds may trigger Windows SmartScreen: choose **More info → Run anyway**.
 
