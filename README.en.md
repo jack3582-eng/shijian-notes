@@ -25,7 +25,9 @@ A lightweight, offline-first notebook for **Windows PC + Android / iOS phones** 
 
 The mobile edition is a zero-dependency PWA with the same design and feature set, installable on your home screen and fully offline:
 
-**Live URL: https://jack3582-eng.github.io/shijian-notes/** (source in [`mobile/`](mobile/README.md), auto-deployed via GitHub Actions once Pages is enabled in repository Settings → Pages → Build and deployment → Source: GitHub Actions)
+**Live URL: https://shijian-notes-mobile.app.workbuddy.host/?sharecode=CANGVR7X53**
+
+Also available on GitHub Pages at `https://jack3582-eng.github.io/shijian-notes/` once enabled in repository Settings → Pages → Build and deployment → Source: GitHub Actions.
 
 - **Android APK**: download `shijian-notes-android.apk` (~4.4 MB) from [Releases](https://github.com/jack3582-eng/shijian-notes/releases) and install it directly (allow "Install unknown apps" when prompted). Built automatically with Capacitor in `.github/workflows/android-apk.yml`.
 - **Android (Chrome / Edge)**: open the URL → `⋮` → **Install app / Add to Home screen**.

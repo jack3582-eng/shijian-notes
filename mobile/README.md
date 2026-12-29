@@ -9,7 +9,9 @@
 | Android | 从仓库 [Releases](https://github.com/jack3582-eng/shijian-notes/releases) 下载 `shijian-notes-android.apk`（约 4.4 MB）直接安装；或用浏览器打开在线地址安装 PWA |
 | iPhone / iPad | Safari 打开在线地址 → 分享 → 添加到主屏幕（iOS 无法直接安装未签名 IPA，PWA 是官方推荐的分发方式，功能一致） |
 
-**在线地址（GitHub Pages）**：https://jack3582-eng.github.io/shijian-notes/
+**立即可用的在线地址**：https://shijian-notes-mobile.app.workbuddy.host/?sharecode=CANGVR7X53
+
+**GitHub Pages 地址**：https://jack3582-eng.github.io/shijian-notes/
 
 > 首次使用需在 GitHub 仓库 **Settings → Pages → Build and deployment** 中把 Source 设为 **GitHub Actions** 开启一次；之后每次推送都会由 `.github/workflows/pages.yml` 自动更新。
 
